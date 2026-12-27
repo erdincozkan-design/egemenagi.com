@@ -59,14 +59,14 @@ th{font-weight:400;color:var(--mute);font-size:12px}td:last-child,th:last-child{
 .go a{background:#191000;color:#fff;text-decoration:none;font-weight:600;padding:13px 20px;border-radius:4px}
 .go a:hover{background:#3a2700}.go :focus-visible{outline-color:#191000}
 footer{padding:16px 16px 34px;color:var(--mute);max-width:110ch;display:grid;gap:7px}
-@media (max-width:1100px){.w3,.w4,.w5{grid-column:span 6}.steps i:not(.on){display:none}}
+@media (max-width:1100px){.w3,.w4,.w5{grid-column:span 6}.p.f{grid-column:span 12}.p.go{height:auto}.steps i:not(.on){display:none}}
 @media (max-width:640px){.w3,.w4,.w5,.w6{grid-column:span 12}.p{height:270px}#net{height:600px}.kv{padding:10px 14px}.p.go{height:auto}}
 @media (prefers-reduced-motion:reduce){.tape div{animation:none}}
 </style>
 </head>
 <body>
 <div class="top"><a class="brand" href="/"><img src="icon.png" alt=""><div><h1>Egemen AGI</h1><span>queen online</span></div></a>
- <div class="kv"><span>Live balance</span><b id="k1">–</b></div><div class="kv"><span>Equity</span><b id="k2">–</b></div>
+ <div class="kv"><span>Live balance, every 2 h</span><b id="k1">–</b></div><div class="kv"><span>Equity</span><b id="k2">–</b></div>
  <div class="kv"><span>Strategies on demo</span><b id="k3">–</b></div><div class="kv"><span>Demo trades closed</span><b id="k4">–</b></div>
  <div class="kv"><span>Markets</span><b id="k5">–</b></div><div class="kv"><span>Demo traders</span><b id="k6">–</b></div>
  <div class="kv clock"><span>UTC</span><b id="clk">00:00:00</b></div></div>
@@ -74,14 +74,14 @@ footer{padding:16px 16px 34px;color:var(--mute);max-width:110ch;display:grid;gap
 <main>
  <article class="p w4" style="--c:var(--up)"><header><h2>Live account</h2><small class="r" id="liveS">real data</small></header><canvas data-f="live"></canvas></article>
  <article class="p w5" style="--c:var(--sky)"><header><h2>EUR/USD</h2><small>simulated feed</small></header><canvas data-f="candle"></canvas></article>
- <article class="p w3" style="--c:var(--pink)"><header><h2>FX wall</h2><small>simulated feed</small></header><canvas data-f="wall"></canvas></article>
+ <article class="p w3 f" style="--c:var(--pink)"><header><h2>FX wall</h2><small>simulated feed</small></header><canvas data-f="wall"></canvas></article>
 
  <article class="p w12" id="net"><header><h2>Hive network</h2><div class="steps" id="steps"></div></header>
   <canvas id="g" role="img" aria-label="Animated network. A queen bee AI sits in the centre, connected to hundreds of scripts: market data, strategy engines, backtests, demo traders, analysts, ranking, risk and news, live trading and reporters."></canvas></article>
 
  <article class="p w4" style="--c:var(--honey)"><header><h2>Demo trades per day</h2><small class="r">real data</small></header><canvas data-f="days"></canvas></article>
  <article class="p w4" style="--c:var(--vio)"><header><h2>Strategies by market</h2><small class="r">real data</small></header><canvas data-f="tree"></canvas></article>
- <article class="p w4" style="--c:var(--blue)"><header><h2>Trading clock</h2><small class="r">real data, server time</small></header><canvas data-f="clock"></canvas></article>
+ <article class="p w4 f" style="--c:var(--blue)"><header><h2>Trading clock</h2><small class="r">real data, server time</small></header><canvas data-f="clock"></canvas></article>
 
  <article class="p w3" style="--c:var(--sky)"><header><h2>Strategy cloud</h2><small>simulated</small></header><canvas data-f="cloud"></canvas></article>
  <article class="p w3" style="--c:var(--up)"><header><h2>Parameter search</h2><small>simulated</small></header><canvas data-f="para"></canvas></article>
@@ -90,11 +90,11 @@ footer{padding:16px 16px 34px;color:var(--mute);max-width:110ch;display:grid;gap
 
  <article class="p w4" style="--c:var(--honey)"><header><h2>Trader bay</h2><small>activity simulated</small></header><canvas data-f="bay"></canvas></article>
  <article class="p w5" style="--c:var(--vio)"><header><h2>Script timeline</h2><small>simulated</small></header><canvas data-f="gantt"></canvas></article>
- <article class="p w3" style="--c:var(--up)"><header><h2>Hive messages</h2><small>simulated</small></header><div class="log" id="log" aria-hidden="true"></div></article>
+ <article class="p w3 f" style="--c:var(--up)"><header><h2>Hive messages</h2><small>simulated</small></header><div class="log" id="log" aria-hidden="true"></div></article>
 
  <article class="p w4" style="--c:var(--sky)"><header><h2>GOLD</h2><small>simulated feed</small></header><canvas data-f="gold"></canvas></article>
  <article class="p w5" style="--c:var(--up)"><header><h2>Latest live trades</h2><small class="r">real data, server time</small></header><div class="tb"><table><thead><tr><th>Closed</th><th>Market</th><th>Side</th><th>Result</th></tr></thead><tbody id="tr"></tbody></table></div></article>
- <article class="p w3 go"><p>Track the account on Myfxbook</p><a href="https://www.myfxbook.com/members/mtumtu/aibee/12201664" rel="noopener">Open Myfxbook</a></article>
+ <article class="p w3 f go"><p>Track the account on Myfxbook</p><a href="https://www.myfxbook.com/members/mtumtu/aibee/12201664" rel="noopener">Open Myfxbook</a></article>
 </main>
 <footer>
  <p id="snap"></p>
@@ -105,7 +105,7 @@ footer{padding:16px 16px 34px;color:var(--mute);max-width:110ch;display:grid;gap
 <script src="hive-data.js"></script>
 <script>
 (function(){
-const H=window.HIVE,$=i=>document.getElementById(i),TAU=Math.PI*2,calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+let H=window.HIVE;const $=i=>document.getElementById(i),TAU=Math.PI*2,calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const C={t:'#e2e9f5',m:'#8492ae',l:'#1c2534',g:'#141b27',h:'#ffb81c',u:'#2fd39b',d:'#ff5c5c',b:'#4aa8ff',v:'#a58bff',p:'#ff62a9',s:'#5fe0e6'};
 let sd=7;const R=()=>(sd=(sd*16807)%2147483647)/2147483647,N=()=>(R()+R()+R()+R()-2)*1.2;
 const nf=n=>n.toLocaleString('en-US'),usd=v=>(v<0?'−':'')+'$'+Math.abs(v).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2}),sg=v=>(v>0?'+':'')+usd(v);
@@ -115,12 +115,14 @@ const T=(x,s,a,b,c,al)=>{x.fillStyle=c||C.m;x.textAlign=al||'left';x.fillText(s,
 const L=(x,p,c,w)=>{x.strokeStyle=c;x.lineWidth=w||1;x.beginPath();p.forEach((q,i)=>i?x.lineTo(q[0],q[1]):x.moveTo(q[0],q[1]));x.stroke()};
 
 /* ---------- header, tape, table ---------- */
-if(H){$('k1').textContent=usd(H.live.balance);$('k2').textContent=usd(H.live.equity);$('k3').textContent=nf(H.demo.strategies);$('k4').textContent=nf(H.demo.closed);$('k5').textContent=H.demo.markets.length;$('k6').textContent=H.demo.traders;
+function fill(){if(!H)return;$('k1').textContent=usd(H.live.balance);$('k2').textContent=usd(H.live.equity);$('k3').textContent=nf(H.demo.strategies);$('k4').textContent=nf(H.demo.closed);$('k5').textContent=H.demo.markets.length;$('k6').textContent=H.demo.traders;
  const mk=()=>H.live.trades.map(r=>'<span><b>'+nm(r[1])+'</b> '+(r[2]==='BUY'?'buy':'sell')+' <b class="'+(r[3]<0?'d':'u')+'">'+sg(r[3])+'</b></span>').join('')+H.demo.markets.map(m=>'<span>'+nm(m[0])+' <b>'+nf(m[1])+'</b> strategies</span>').join('');
  $('tape').innerHTML=mk()+mk();
  $('tr').innerHTML=H.live.trades.map(r=>'<tr><td>'+dd(r[0])+' '+r[0].slice(11)+'</td><td>'+nm(r[1])+'</td><td>'+(r[2]==='BUY'?'Buy':'Sell')+'</td><td class="'+(r[3]<0?'d':'u')+'">'+sg(r[3])+'</td></tr>').join('');
- $('liveS').textContent='real data since '+dd(H.live.since);
- $('snap').textContent='Real data measured on '+dd(H.updated)+' '+H.updated.slice(0,4)+', '+H.updated.slice(11,16)+' UTC.'}
+ $('liveS').textContent='real data, every 2 hours';
+ $('snap').textContent='Real data measured on '+dd(H.updated)+' '+H.updated.slice(0,4)+', '+H.updated.slice(11,16)+' UTC. Refreshed automatically every 2 hours.'}
+fill();
+setInterval(()=>{if(!document.hidden)fetch('hive-data.js?t='+Math.floor(Date.now()/6e5)).then(r=>r.ok?r.text():'').then(t=>{if(t.startsWith('window.HIVE=')){H=JSON.parse(t.slice(12).replace(/;\s*$/,''));fill()}}).catch(()=>{})},9e5);
 const ck=()=>$('clk').textContent=new Date().toISOString().slice(11,19);ck();setInterval(ck,1000);
 
 /* ---------- simulated series ---------- */
@@ -143,8 +145,9 @@ const cn=['EUR','GBP','AUD','NZD','CAD','CHF','JPY','XAU'],cm=cn.map((_,i)=>cn.m
 const gt=[];const gc=[C.h,C.s,C.v,C.u,C.p,C.b];for(let r=0;r<11;r++){let a=R()*4;while(a<100){const l=1.5+R()*R()*17;gt.push([r,a,l,gc[(r+(R()<.25?1:0))%6]]);a+=l+.5+R()*3}}
 const bl=Array.from({length:17},()=>Array.from({length:26},()=>R()*R()));
 const D={
-live:[2,(x,w,h)=>{if(!H)return;const l=H.live,c=l.curve||[0];F(x,11);T(x,'balance',12,20);T(x,'closed trades, net',w-12,20,C.m,'right');F(x,34,600);T(x,usd(l.balance),12,54,C.t);F(x,18,600);T(x,sg(l.net),w-12,48,l.net<0?C.d:C.u,'right');
- const hi=Math.max(0,...c),lo=Math.min(0,...c),a=74,b=h-50,Y=v=>a+(hi-v)/(hi-lo||1)*(b-a),P=c.map((v,i)=>[12+i*(w-24)/(c.length-1||1),Y(v)]);L(x,[[12,Y(0)],[w-12,Y(0)]],C.l);
+live:[2,(x,w,h)=>{if(!H)return;const l=H.live,c=l.curve||[0];F(x,11);T(x,'balance',12,20);T(x,'closed, since '+dd(l.since),w-12,20,C.m,'right');F(x,34,600);T(x,usd(l.balance),12,54,C.t);F(x,18,600);T(x,sg(l.net),w-12,48,l.net<0?C.d:C.u,'right');
+ F(x,11);T(x,'updated '+dd(H.updated)+' '+H.updated.slice(11,16)+' UTC',12,73);
+ const hi=Math.max(0,...c),lo=Math.min(0,...c),a=90,b=h-50,Y=v=>a+(hi-v)/(hi-lo||1)*(b-a),P=c.map((v,i)=>[12+i*(w-24)/(c.length-1||1),Y(v)]);L(x,[[12,Y(0)],[w-12,Y(0)]],C.l);
  x.save();x.beginPath();x.moveTo(12,Y(0));P.forEach(p=>x.lineTo(p[0],p[1]));x.lineTo(w-12,Y(0));x.closePath();x.clip();x.globalAlpha=.2;x.fillStyle=C.u;x.fillRect(0,a,w,Y(0)-a);x.fillStyle=C.d;x.fillRect(0,Y(0),w,b-Y(0));x.restore();L(x,P,C.h,2);
  F(x,11);[['closed',l.closed],['in profit',l.wins],['open now',l.open],['equity',usd(l.equity)]].forEach((q,i)=>{const X=12+i*(w-24)/4;T(x,q[0],X,h-26);F(x,13,600);T(x,''+q[1],X,h-9,C.t);F(x,11)})}],
 candle:[8,(x,w,h)=>drawC(x,w,h,eur,5)],gold:[8,(x,w,h)=>drawC(x,w,h,gld,1)],
